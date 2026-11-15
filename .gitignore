@@ -11,3 +11,4 @@ build/
 .streamlit/
 .streamlit/secrets.toml
 streamlit/secrets.toml
+.idea
