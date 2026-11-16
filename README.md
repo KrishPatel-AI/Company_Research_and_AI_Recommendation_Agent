@@ -1,4 +1,4 @@
-# AI-Powered Research & Recommendation Agent
+# Company Research & AI Recommendation Agent
 
 An enterprise intelligence platform that leverages Google Gemini 2.5 Pro with real-time Google Search grounding to perform corporate research, analyze operational bottlenecks, discover high-impact artificial intelligence opportunities, generate personalized executive pitches, and export publication-ready reports in Markdown, PDF, and JSON formats.
 
@@ -52,7 +52,7 @@ An enterprise intelligence platform that leverages Google Gemini 2.5 Pro with re
 
 ## Project Overview
 
-The **AI-Powered Research & Recommendation Agent** is a full-stack Python application designed to assist enterprise sales teams, management consultants, and technology strategists in conducting deep corporate reconnaissance. 
+The **Company Research & AI Recommendation Agent** is a full-stack Python application designed to assist enterprise sales teams, management consultants, and technology strategists in conducting deep corporate reconnaissance. 
 
 Given only a company name (e.g., *NVIDIA*, *Adani Realty*, *Prestige Group*), the agent queries Google Gemini models integrated with live Google Search grounding. It synthesizes publicly available market intelligence, operational profiles, financial signals, and strategic roadmaps into an organized, five-part assessment dossier. The application also provides an on-demand competitor comparison matrix and enables users to export reports into three industry-standard formats: raw Markdown, formatted A4 PDF, and structured JSON.
 
@@ -249,7 +249,7 @@ flowchart TD
 ## Project Structure
 
 ```
-AI_Powered_Research_and_Recommendation_Agent/
+Company_Research_and_AI_Recommendation_Agent/
 ├── .devcontainer/
 │   └── devcontainer.json       # Dev container configuration for VS Code & Codespaces
 ├── .idea/                      # IntelliJ / PyCharm workspace metadata (untracked)
@@ -391,8 +391,8 @@ This format provides consumers with both raw markdown strings and calculated lin
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/KrishPatel-AI/AI_Powered_Research_and_Recommendation_Agent.git
-   cd AI_Powered_Research_and_Recommendation_Agent
+   git clone https://github.com/KrishPatel-AI/Company_Research_and_AI_Recommendation_Agent.git
+   cd Company_Research_and_AI_Recommendation_Agent
    ```
 
 2. **Create a Virtual Environment**:
