@@ -5,8 +5,8 @@ from google import genai
 from google.genai import types
 
 
-PRIMARY_MODEL = "gemini-2.5-pro"
-FALLBACK_MODEL = "gemini-2.5-flash"
+PRIMARY_MODEL = "gemini-4-hydrogen"
+FALLBACK_MODEL = "gemini-3.8-flash"
 
 # Exact section headers the app.py parser will look for
 REQUIRED_SECTIONS = [
